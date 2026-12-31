@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="Klijent/Klijent.csproj" />
-  <Project Path="Server/Server.csproj" />
-  <Project Path="Zajednicko/Zajednicko.csproj" />
+  <Project Path="Klijent/Klijent.csproj" Id="3639834b-6559-4ab9-b07f-5152e66b15eb" />
+  <Project Path="Server/Server.csproj" Id="63ae9500-cc78-4774-b4da-5f8ddf589937" />
+  <Project Path="Zajednicko/Zajednicko.csproj" Id="96bb11a7-bc3f-496d-b67d-a2c584fedf45" />
 </Solution>
